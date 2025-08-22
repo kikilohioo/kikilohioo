@@ -73,6 +73,7 @@ My vision for the future is to be able to build platforms, systems, applications
   <img alt="GitHub" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" width="55"/>
   <img alt="Agile" src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Agile-logo.svg" width="65"/>
   <img alt="Kanban" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Trello_logo.svg" width="65"/>
+  <img alt="ora2pg" src="#" width="65"/>
 </div>
 
 
@@ -83,6 +84,3 @@ My vision for the future is to be able to build platforms, systems, applications
 - 📧 **Email:** vieracaiqui@gmail.com  
 - 💼 **LinkedIn:** [linkedin.com/in/caiquiviera](https://www.linkedin.com/in/caiquiviera)  
 - 🐙 **Instagram:** [instagram.com/kikimaaan](https://www.instagram.com/kikimaaan/)  
-
----
-✨ *“Clean code, scalable systems, and continuous learning — that’s my approach to development.”*
